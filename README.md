@@ -1,45 +1,47 @@
-# EMBERFALL · 마지막 봉화
+# EMBERFALL · 마지막 봉화 | The Last Beacon
 
-**The Last Beacon** · Windows x64 · 한국어 게임 / Korean-language game
+Windows x64 · 게임 내 언어는 한국어입니다. / The game is currently in Korean.
 
-[한국어](#한국어) · [English](#english) · [Releases](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases) · [피드백 / Feedback](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/issues)
+[한국어](#한국어) · [English](#english) · [Releases](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases) · [개발 일지 / Devlog](https://www.patreon.com/c/tonggyejeongggang)
 
 ## 한국어
 
-**무료 데모 배포 안내** — 설치 파일은 공개 후 [Releases](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases)에서 받을 수 있습니다. Patreon 가입이나 결제는 필요 없습니다. 다운로드할 때는 해당 버전의 **Assets**에서 Windows 설치 파일을 선택하세요. GitHub의 자동 생성 파일인 ‘Source code’에는 게임이 없습니다.
+**무료 데모 배포 준비 중** · 설치 파일은 아직 공개되지 않았습니다. 공개 후 [Releases](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases)의 **Assets**에서 Windows 설치 파일(`.msi`)을 받으세요. Patreon 가입이나 결제는 필요 없습니다. GitHub가 자동으로 생성하는 ‘Source code’ 압축 파일에는 게임이 들어 있지 않습니다.
 
-아리아와 함께 횃불이 비추는 던전을 돌파하세요. 궁수가 활시위를 당기는 사이, 방어로 버틸지 옆으로 피하고 반격할지 결정해야 합니다. 검과 갑옷을 모으고 스킬을 골라 다음 층의 정예 부대와 보스에 도전하세요.
+궁수가 활시위를 당깁니다. 제자리에서 막을까요, 옆으로 피하고 반격할까요? 〈마지막 봉화〉는 아리아와 함께 횃불이 비추는 던전을 오르는 다크 판타지 액션 로그라이트입니다. 검과 갑옷을 모으고 스킬을 선택해 정예 부대와 보스에 도전하세요.
 
 ### v1.6 · 핏빛 회랑
 
-- **궁수 전투** — 화살이 날아오기 전 시위를 당기는 동작을 보고 회피하거나 방어할 수 있습니다.
-- **던전** — 어두운 석재 바닥, 횃불, 전투 흔적으로 회랑의 분위기를 다듬었습니다.
-- **장비** — 잿철, 서리, 월식, 태양으로 이어지는 장비의 색과 형태를 검과 갑옷에서 확인해 보세요.
+- **궁수**가 활시위를 당기는 동작을 보고 화살을 막거나 피할 수 있습니다.
+- **회랑**의 어두운 돌바닥에 횃불과 지난 전투의 흔적을 더했습니다.
+- **장비**는 잿철, 서리, 월식, 태양 세트마다 검과 갑옷의 색과 형태가 다릅니다.
 
-### 다음 개발 방향
+### 다음 목표
 
-먼저 위에서 내려다볼 때 검은 갑옷과 활이 바닥에 묻히는 문제를 다듬고 싶습니다. 그다음에는 적마다 공격의 전조를 구별하기 쉽게 하고, 보스마다 반격할 타이밍을 달리하는 방향을 검토하고 있습니다. 여러분의 첫 원정 이야기가 우선순위를 정하는 데 도움이 됩니다.
+위에서 내려다볼 때도 검은 갑옷과 활이 바닥과 구분되도록 다듬고 있습니다. 이후에는 적마다 공격 직전의 동작을 더 뚜렷하게 만들고, 보스마다 반격의 기회를 다르게 주는 방안을 검토하고 있습니다.
 
-[의견 남기기](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/issues/new) · 어느 층에서 어떤 동작을 알아보기 어려웠나요? 오류 제보에는 게임 버전, 실행 모드, 재현 순서를 적어 주세요. 공개 게시물에서 개인정보와 PC 사용자 경로는 지워 주세요.
+[의견 남기기](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/issues/new) · 어느 층에서 어떤 공격을 알아보기 어려웠나요? 당시 카메라 시점도 알려 주세요. 오류를 제보할 때는 게임 버전과 실행 모드, 문제가 발생한 순서를 적고 개인정보나 PC 사용자 이름이 포함된 경로는 지워 주세요.
 
 ## English
 
-**Free demo** — Once published, the Windows installer will be available under **Assets** on the [Releases page](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases). No Patreon membership or payment required. The automatic GitHub source archives do not contain the game. The game interface is in Korean.
+**Free demo coming soon.** The installer is not yet available. Once the demo is live, look for the Windows installer (`.msi`) under **Assets** on the [Releases page](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/releases). No Patreon membership or payment is required. GitHub’s automatic source code archives do not contain the game.
 
-Lead Aria through a torchlit dungeon in this dark fantasy action roguelite. When an archer draws, do you hold your ground or dodge into a counterattack? Collect swords and armor, choose skills, and take on elite squads and bosses as you climb.
+An archer draws. Do you stand your ground and block, or sidestep and strike back? In this dark fantasy action roguelite, guide Aria up through a torchlit dungeon. Collect swords and armor, choose your skills, and face elite squads and bosses.
 
 ### What’s new in v1.6
 
-- **Archers** draw before firing. Watch the bow to time a block or sidestep.
-- **The corridors** now feature dark stone floors, pools of torchlight and traces of earlier battles.
-- **Gear** changes appearance as you progress from plain steel to the fiery gold of legendary equipment.
+- Watch archers draw their bows to time a block or dodge.
+- Torchlight and traces of earlier battles break up the dark stone floors of the corridors.
+- Each of the four equipment sets has a distinct color palette and silhouette, from the sword guard to the shoulder plates.
 
-### Where the game is headed
+### What’s next
 
-My first priority is making dark armor and bows easier to see from above without losing the dungeon atmosphere. Next I want to give enemies clearer attack cues and each boss a distinct window for counterattacks.
+I’m working on making dark armor and bows easier to spot from above. I also want to give each enemy a more recognizable windup and each boss a distinct opening for a counterattack.
 
-[Share feedback](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/issues/new) · Which floor and camera angle made an attack hard to read? For bugs, include the version, launch mode and steps to reproduce. Remove personal details and local account paths before posting.
+[Share feedback](https://github.com/kkangtonggyejeong3-crypto/EMBERFALL-Demo/issues/new) · Which attack was hard to read? Tell me the floor and camera angle. For bugs, include the game version, launch mode, and steps to reproduce the problem. Please remove personal details and file paths that reveal your username.
 
 ---
 
-개발 일지 · [Patreon](https://www.patreon.com/c/tonggyejeongggang) · Solo development with AI assistance, Unreal Engine and Blender. This repository hosts distribution notes and player feedback.
+Unreal Engine과 Blender를 사용해 AI의 도움을 받아 혼자 개발하고 있습니다. 이 저장소는 데모 배포와 의견 수렴을 위한 공간입니다.
+
+I’m developing EMBERFALL solo with Unreal Engine, Blender, and AI assistance. This repository is for demo releases and player feedback.
